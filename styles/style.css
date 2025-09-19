@@ -1,0 +1,264 @@
+body { 
+    font-family: Arial, sans-serif; 
+    margin: 0; 
+    padding: 0; 
+    background-color: #f5f5f5;
+}
+
+header { 
+    padding: 40px 20px 20px; 
+    text-align: center; 
+    background-color: white;
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin: 0 0 10px 0;
+    color: #333;
+    font-weight: bold;
+}
+
+header p {
+    font-style: italic;
+    color: #666;
+    font-size: 1.1em;
+    margin: 0;
+}
+
+section { 
+    padding: 40px 20px; 
+    text-align: center; 
+    background-color: white;
+    margin: 0;
+}
+
+section h2 {
+    font-size: 2em;
+    color: #333;
+    margin: 0 0 20px 0;
+    font-weight: bold;
+}
+
+section p {
+    font-size: 1.1em;
+    color: #666;
+    margin: 0;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.actividades { 
+    display: flex; 
+    justify-content: center; 
+    gap: 80px; 
+    margin: 40px 0 0 0; 
+    flex-wrap: wrap;
+}
+
+.actividad {
+    text-align: center;
+}
+
+.actividad-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    transition: transform 0.2s;
+}
+
+.actividad-btn:hover {
+    transform: scale(1.05);
+}
+
+.actividad img { 
+    width: 120px; 
+    height: 120px; 
+    border-radius: 15px;
+    margin-bottom: 15px;
+    object-fit: cover;
+    pointer-events: none;
+}
+
+.actividad div {
+    font-size: 1.1em;
+    color: #333;
+    font-weight: 500;
+    pointer-events: none;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.5);
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 5% auto;
+    padding: 40px;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 600px;
+    position: relative;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+.modal-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.modal-header h2 {
+    font-size: 1.8em;
+    color: #333;
+    margin: 0 0 10px 0;
+}
+
+.modal-header p {
+    color: #666;
+    font-size: 1em;
+    margin: 0;
+}
+
+.close {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    color: #aaa;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close:hover {
+    color: #000;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+    font-weight: 500;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 1em;
+    box-sizing: border-box;
+}
+
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    font-size: 1em;
+    resize: vertical;
+    min-height: 120px;
+    box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+.submit-btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1em;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    display: block;
+    margin: 0 auto;
+}
+
+.submit-btn:hover {
+    background-color: #0056b3;
+}
+
+footer { 
+    padding: 40px 20px; 
+    text-align: center; 
+    background-color: #333;
+    color: white;
+}
+
+footer h3 {
+    font-size: 1.5em;
+    margin: 0 0 30px 0;
+    color: white;
+}
+
+.redes {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.red-social {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #444;
+    padding: 10px 15px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+    transition: background-color 0.3s;
+}
+
+.red-social:hover {
+    background-color: #555;
+}
+
+.red-social img {
+    width: 24px;
+    height: 24px;
+    border-radius: 4px;
+}
+
+.red-social span {
+    font-size: 0.9em;
+}
+
+hr { 
+    margin: 0; 
+    border: none;
+    height: 1px;
+    background-color: #ddd;
+}
+
+@media (max-width: 768px) {
+    .actividades {
+        gap: 40px;
+    }
+    .redes {
+        gap: 20px;
+    }
+    header h1 {
+        font-size: 2em;
+    }
+    section h2 {
+        font-size: 1.5em;
+    }
+}
